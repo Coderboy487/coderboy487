@@ -1,67 +1,42 @@
 # Vishal | Software Developer
 
-### JavaScript & TypeScript Developer · Backend-Focused Engineer
+### Backend-Focused JavaScript & TypeScript Developer
 
-I build with JavaScript and TypeScript, explore backend engineering, and enjoy understanding how modern applications work behind the scenes.
+I enjoy building applications and exploring how modern software works behind the scenes.
 
-Currently focused on Node.js, scalable backend architecture, caching, and containerization.
+Currently focused on Node.js, backend engineering, caching, and containerization.
 
----
+## About Me
 
-### About Me
+- Exploring backend and full-stack development.
+- Working with JavaScript and TypeScript.
+- Building with Node.js and React.
+- Exploring Redis and Docker.
+- Improving software engineering and problem-solving skills.
 
-- Building my skills in backend and full-stack development.
-- Working with Node.js, JavaScript, and TypeScript.
-- Exploring Redis for caching and high-performance applications.
-- Using Docker to understand containerized development.
-- Exploring React to build modern user interfaces.
-- Currently working towards building practical projects and a developer portfolio.
+## Tech Stack
 
----
+- **Languages:** JavaScript, TypeScript
+- **Frontend:** React
+- **Backend:** Node.js
+- **Caching:** Redis
+- **DevOps & Tools:** Docker, Git, GitHub, VS Code
 
-### Tech Stack
-
-**Languages**
-- JavaScript · TypeScript
-
-**Frontend**
-- React
-
-**Backend**
-- Node.js
-
-**Caching**
-- Redis
-
-**DevOps & Tools**
-- Docker · Git · GitHub · VS Code
-
----
-
-### What I'm Focusing On
+## Current Focus
 
 - REST API development
 - Backend architecture
 - Authentication and authorization
-- Database integration
-- Caching with Redis
+- Redis caching
 - Dockerized applications
-- Writing clean and maintainable code
+- Clean and maintainable code
 
----
+## Projects
 
-### Projects
+Projects and portfolio coming soon.
 
-*Projects and portfolio coming soon.*
-
----
-
-### Connect With Me
+## Connect
 
 - GitHub: [@coderboy487](https://github.com/coderboy487)
-- Email : [vishalwork018@gmail.com]
-
-
----
 
 *Learning by building. Improving through engineering.*
